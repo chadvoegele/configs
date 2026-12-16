@@ -1,3 +1,6 @@
 Host *
   KexAlgorithms mlkem768x25519-sha256,sntrup761x25519-sha512,sntrup761x25519-sha512@openssh.com
   Ciphers chacha20-poly1305@openssh.com,aes256-gcm@openssh.com
+
+Host chaddev.lan chaddisk.lan chadlaptop.lan chadphone.lan chadrouter.lan chadserver.lan chadvm0.lan
+  HostKeyAlgorithms ssh-mldsa44-ed25519
